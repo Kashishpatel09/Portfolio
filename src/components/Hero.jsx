@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 import {
   Github,
@@ -10,6 +11,11 @@ import {
   Gauge,
   Code2,
   User,
+  Server,
+  Palette,
+  Workflow,
+  ChartNoAxesCombined,
+  Globe,
 } from "lucide-react";
 import { site } from "../data/site.js";
 
@@ -69,17 +75,20 @@ export default function Hero() {
           </motion.span>
 
           <motion.h1 variants={item} className="hero-title">
-            I&apos;m {site.name}
+            I'm {site.name}
           </motion.h1>
 
-            <motion.p variants={item} className="hero-subtitle">
-            <p>
-             An aspiring MERN Stack Developer and Data Analyst with a strong interest in web development, data analysis, and visualization.
-            </p>
-            </motion.p>
+          <motion.p variants={item} className="hero-subtitle">
+            An aspiring MERN Stack Developer and Data Analyst with a strong
+            interest in web development, data analysis, and visualization.
+          </motion.p>
 
           <motion.p variants={item} className="hero-desc">
-           I enjoy building responsive web applications and working with data to discover meaningful insights. I use MongoDB, Express.js, React.js, and Node.js to develop full-stack applications, along with Excel, SQL, Power BI, and Python to clean, analyze, and visualize data through interactive dashboards.
+            I enjoy building responsive web applications and working with
+            data to discover meaningful insights. I use MongoDB, Express.js,
+            React.js, and Node.js to develop full-stack applications, along
+            with Excel, SQL, Power BI, and Python to clean, analyze, and
+            visualize data through interactive dashboards.
           </motion.p>
 
           {/* BUTTONS */}
@@ -271,6 +280,7 @@ export default function Hero() {
 // ----------------------------------------------------
 
 const SKILL_BADGES = [
+  // Data Analytics Skills
   {
     label: "Excel",
     icon: Sheet,
@@ -287,6 +297,16 @@ const SKILL_BADGES = [
     label: "Python",
     icon: Code2,
   },
+  {
+    label: "Power Query",
+    icon: Workflow,
+  },
+  {
+    label: "DAX",
+    icon: ChartNoAxesCombined,
+  },
+
+  // MERN Stack Development Skills
   {
     label: "MongoDB",
     icon: Database,
@@ -316,20 +336,12 @@ const SKILL_BADGES = [
     icon: Palette,
   },
   {
-    label: "Power Query",
-    icon: Workflow,
-  },
-  {
-    label: "DAX",
-    icon: ChartNoAxesCombined,
+    label: "REST APIs",
+    icon: Globe,
   },
   {
     label: "Git & GitHub",
     icon: Github,
-  },
-  {
-    label: "REST APIs",
-    icon: Globe,
   },
 ];
 
@@ -355,7 +367,7 @@ function ProfileAnalyticsPanel() {
           <img
             className="photo-img"
             src={profilePhoto}
-            alt={`${site.name}, Fresher Data Analyst`}
+            alt={`${site.name}, MERN Stack Developer and Data Analyst`}
           />
         ) : (
           <div
