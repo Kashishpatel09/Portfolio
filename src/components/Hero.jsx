@@ -65,7 +65,7 @@ export default function Hero() {
           animate="show"
         >
           <motion.span variants={item} className="hero-badge">
-            Open to Data Analyst / Business Analyst roles
+            Open to MERN Stack Developer / Data Analyst Roles
           </motion.span>
 
           <motion.h1 variants={item} className="hero-title">
@@ -74,15 +74,12 @@ export default function Hero() {
 
             <motion.p variants={item} className="hero-subtitle">
             <p>
-              An aspiring Data Analyst with a strong
-              interest in data analysis and visualization.
+             An aspiring MERN Stack Developer and Data Analyst with a strong interest in web development, data analysis, and visualization.
             </p>
             </motion.p>
 
           <motion.p variants={item} className="hero-desc">
-            I like working with data and finding useful information from it.
-            I use Excel, SQL, Power BI and Python to clean data, analyze it
-            and create dashboards.
+           I enjoy building responsive web applications and working with data to discover meaningful insights. I use MongoDB, Express.js, React.js, and Node.js to develop full-stack applications, along with Excel, SQL, Power BI, and Python to clean, analyze, and visualize data through interactive dashboards.
           </motion.p>
 
           {/* BUTTONS */}
