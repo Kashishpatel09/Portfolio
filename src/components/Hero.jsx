@@ -287,6 +287,50 @@ const SKILL_BADGES = [
     label: "Python",
     icon: Code2,
   },
+  {
+    label: "MongoDB",
+    icon: Database,
+  },
+  {
+    label: "Express.js",
+    icon: Code2,
+  },
+  {
+    label: "React.js",
+    icon: Code2,
+  },
+  {
+    label: "Node.js",
+    icon: Server,
+  },
+  {
+    label: "JavaScript",
+    icon: Code2,
+  },
+  {
+    label: "HTML5",
+    icon: Code2,
+  },
+  {
+    label: "CSS3",
+    icon: Palette,
+  },
+  {
+    label: "Power Query",
+    icon: Workflow,
+  },
+  {
+    label: "DAX",
+    icon: ChartNoAxesCombined,
+  },
+  {
+    label: "Git & GitHub",
+    icon: Github,
+  },
+  {
+    label: "REST APIs",
+    icon: Globe,
+  },
 ];
 
 
